@@ -85,9 +85,9 @@ STORIES = [
     ("07", "ASIA", "TUNNEL FIRE IN CHINA KILLS 26",
      "A truck tyre caught fire in the Jikeng tunnel in Fujian, killing 26 people.",
      "AP"),
-    ("08", "MARKETS", "BITCOIN CRASHES BELOW $42,000",
-     "Bitcoin fell 22% to $41,958 — its lowest since January 2024 — as $3.9bn of positions were sold.",
-     "BLOOMBERG"),
+    ("08", "MARKETS", "BITCOIN SINKS BELOW $44,000",
+     "Bitcoin fell to $43,950 — down ~2% in a day, 26% in a week — as $3.8bn of positions were sold.",
+     "COINGECKO"),
     ("09", "WORLD", "GAMBIA VOTES WITH MARBLES",
      "Gambians voted with glass marbles in drums; results are due today, with Barrow ahead.",
      "REUTERS"),
@@ -161,10 +161,10 @@ BRIEFS = [
 ]
 
 TIMELINE = [
-    ("01:24", "Bitcoin plunge first reported"),
+    ("01:24", "Bitcoin slide first reported"),
     ("05:15", "CIA: Putin unlikely to seek peace before spring"),
     ("05:25", "Partisans claim Crimea power cut"),
-    ("06:56", "Bitcoin below $42,000"),
+    ("06:56", "Bitcoin steadies near $44,000"),
     ("08:45", "Papua toll reaches 64"),
 ]
 
@@ -173,7 +173,7 @@ MARKETS_1 = ("MARKETS — CLOSE 6 DEC 2026:   S&P 500 7,297.07 -1.47%   ·   "
              "DAX 25,917.05 +0.40%")
 MARKETS_2 = ("CAC 40 8,347.40 -0.22%   ·   NIKKEI 59,944.73 -2.70%   ·   "
              "BRENT $91.63 -1.41%   ·   GOLD $3,783.30 +0.33%   ·   "
-             "BITCOIN $41,958")
+             "BITCOIN $43,950")
 
 PINS = [
     ("FORT HOOD", -97.8, 31.1, 4, 7),
